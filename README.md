@@ -18,7 +18,7 @@ To create a simplified CAMU Schedule webpage using Bootstrap. The page presents 
 6. Use Bootstrap table classes: `table`, `table-bordered`, `table-striped`, `table-hover`, and `table-responsive`.
 7. Use Bootstrap layout and utility classes only; do not add custom CSS.
 8. Add a footer containing the student's name.
-9. Run the page locally and capture desktop and mobile output screenshots.
+9. Run the page locally and capture full-page and timetable output screenshots.
 
 ## PROGRAM
 
